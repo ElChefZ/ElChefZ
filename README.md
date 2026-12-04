@@ -10,6 +10,7 @@
 <a href="https://github.com/ElChefZ/security-gatekeeper"><img src="https://img.shields.io/badge/-security--gatekeeper-111?style=flat-square&logo=claude&logoColor=22E6A8" alt="security-gatekeeper"></a>
 <a href="https://github.com/ElChefZ/design-director"><img src="https://img.shields.io/badge/-design--director-111?style=flat-square&logo=claude&logoColor=FF7A59" alt="design-director"></a>
 <a href="https://github.com/ElChefZ/favowrite"><img src="https://img.shields.io/badge/-favowrite-111?style=flat-square&logo=claude&logoColor=8FD0FF" alt="favowrite"></a>
+<a href="https://github.com/ElChefZ/MiniWin"><img src="https://img.shields.io/badge/-MiniWin-111?style=flat-square&logo=github&logoColor=5EEAD4" alt="MiniWin"></a>
 <img src="https://komarev.com/ghpvc/?username=ElChefZ&style=flat-square&color=8AA4FF&label=visitors" alt="visitors">
 
 </div>
@@ -44,6 +45,15 @@ const elchef = {
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
 <img src="https://img.shields.io/badge/-.NET%2010-111?style=flat-square&logo=dotnet&logoColor=512BD4">
 <img src="https://img.shields.io/badge/-WinUI%203-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<a href="https://github.com/ElChefZ/MiniWin"><img src="https://raw.githubusercontent.com/ElChefZ/MiniWin/main/docs/images/desktop.jpg" alt="MiniWin" width="70%"></a><br>
+<b><a href="https://github.com/ElChefZ/MiniWin">MiniWin</a></b> · tiling window manager for Windows 10/11, inspired by Omarchy<br>
+<img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
+<img src="https://img.shields.io/badge/-.NET%20Framework%204.8-111?style=flat-square&logo=dotnet&logoColor=512BD4">
+<img src="https://img.shields.io/badge/-Win32-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
 </td>
 </tr>
 </table>
