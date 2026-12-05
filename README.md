@@ -33,7 +33,7 @@ const elchef = {
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/CleanPano/CleanPano"><img src="https://raw.githubusercontent.com/CleanPano/CleanPano/main/images/home-dark.png" alt="CleanPano"></a><br>
+<a href="https://github.com/CleanPano/CleanPano"><img src="./assets/thumbs/cleanpano.png" alt="CleanPano"></a><br>
 <b><a href="https://github.com/CleanPano/CleanPano">CleanPano</a></b> · PC cleaner &amp; optimizer for Windows 10/11<br>
 <img src="https://img.shields.io/badge/-PowerShell-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzUzOTFGRSIgZD0iTTMgNGw5IDgtOSA4VjE2bDUtNC01LTR6TTEyIDE4aDl2MmgtOXoiLz48L3N2Zz4=">
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
@@ -41,7 +41,7 @@ const elchef = {
 <img src="https://img.shields.io/badge/-HTML%2FCSS%2FJS-111?style=flat-square&logo=javascript&logoColor=F7DF1E">
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/CleanPano/CleanWinVista"><img src="https://raw.githubusercontent.com/CleanPano/CleanWinVista/main/docs/images/social-preview.png" alt="CleanWinVista"></a><br>
+<a href="https://github.com/CleanPano/CleanWinVista"><img src="./assets/thumbs/cleanwinvista.png" alt="CleanWinVista"></a><br>
 <b><a href="https://github.com/CleanPano/CleanWinVista">CleanWinVista</a></b> · macOS-style floating dock for Windows 11<br>
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
 <img src="https://img.shields.io/badge/-.NET%2010-111?style=flat-square&logo=dotnet&logoColor=512BD4">
@@ -50,14 +50,14 @@ const elchef = {
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/ElChefZ/MiniWin"><img src="https://raw.githubusercontent.com/ElChefZ/MiniWin/main/docs/images/desktop.jpg" alt="MiniWin"></a><br>
+<a href="https://github.com/ElChefZ/MiniWin"><img src="./assets/thumbs/miniwin.jpg" alt="MiniWin"></a><br>
 <b><a href="https://github.com/ElChefZ/MiniWin">MiniWin</a></b> · tiling window manager for Windows 10/11, inspired by Omarchy<br>
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
 <img src="https://img.shields.io/badge/-.NET%20Framework%204.8-111?style=flat-square&logo=dotnet&logoColor=512BD4">
 <img src="https://img.shields.io/badge/-Win32-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/ElChefZ/PassSecure"><img src="https://raw.githubusercontent.com/ElChefZ/PassSecure/main/assets/screenshots/01-main-window.png" alt="PassSecure"></a><br>
+<a href="https://github.com/ElChefZ/PassSecure"><img src="./assets/thumbs/passsecure.png" alt="PassSecure"></a><br>
 <b><a href="https://github.com/ElChefZ/PassSecure">PassSecure</a></b> · password-lock your folders on Windows &amp; Linux, post-quantum crypto<br>
 <img src="https://img.shields.io/badge/-BETA-A78BFA?style=flat-square">
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
