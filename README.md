@@ -11,6 +11,7 @@
 <a href="https://github.com/ElChefZ/design-director"><img src="https://img.shields.io/badge/-design--director-111?style=flat-square&logo=claude&logoColor=FF7A59" alt="design-director"></a>
 <a href="https://github.com/ElChefZ/favowrite"><img src="https://img.shields.io/badge/-favowrite-111?style=flat-square&logo=claude&logoColor=8FD0FF" alt="favowrite"></a>
 <a href="https://github.com/ElChefZ/MiniWin"><img src="https://img.shields.io/badge/-MiniWin-111?style=flat-square&logo=github&logoColor=5EEAD4" alt="MiniWin"></a>
+<a href="https://github.com/ElChefZ/PassSecure"><img src="https://img.shields.io/badge/-PassSecure-111?style=flat-square&logo=github&logoColor=A78BFA" alt="PassSecure"></a>
 <img src="https://komarev.com/ghpvc/?username=ElChefZ&style=flat-square&color=8AA4FF&label=visitors" alt="visitors">
 
 </div>
@@ -48,12 +49,21 @@ const elchef = {
 </td>
 </tr>
 <tr>
-<td align="center" colspan="2">
-<a href="https://github.com/ElChefZ/MiniWin"><img src="https://raw.githubusercontent.com/ElChefZ/MiniWin/main/docs/images/desktop.jpg" alt="MiniWin" width="70%"></a><br>
+<td align="center" width="50%">
+<a href="https://github.com/ElChefZ/MiniWin"><img src="https://raw.githubusercontent.com/ElChefZ/MiniWin/main/docs/images/desktop.jpg" alt="MiniWin"></a><br>
 <b><a href="https://github.com/ElChefZ/MiniWin">MiniWin</a></b> · tiling window manager for Windows 10/11, inspired by Omarchy<br>
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
 <img src="https://img.shields.io/badge/-.NET%20Framework%204.8-111?style=flat-square&logo=dotnet&logoColor=512BD4">
 <img src="https://img.shields.io/badge/-Win32-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/ElChefZ/PassSecure"><img src="https://raw.githubusercontent.com/ElChefZ/PassSecure/main/assets/screenshots/01-main-window.png" alt="PassSecure"></a><br>
+<b><a href="https://github.com/ElChefZ/PassSecure">PassSecure</a></b> · password-lock your folders on Windows &amp; Linux, post-quantum crypto<br>
+<img src="https://img.shields.io/badge/-BETA-A78BFA?style=flat-square">
+<img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
+<img src="https://img.shields.io/badge/-WPF-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
+<img src="https://img.shields.io/badge/-Avalonia-111?style=flat-square&logo=linux&logoColor=FCC624">
+<img src="https://img.shields.io/badge/-AES--256%20·%20ML--KEM-111?style=flat-square">
 </td>
 </tr>
 </table>
@@ -109,6 +119,7 @@ const elchef = {
 <img src="https://img.shields.io/badge/-.NET-111?style=flat-square&logo=dotnet&logoColor=512BD4">
 <img src="https://img.shields.io/badge/-WinUI%203-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
 <img src="https://img.shields.io/badge/-WebView2-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
+<img src="https://img.shields.io/badge/-Avalonia-111?style=flat-square&logo=linux&logoColor=FCC624">
 </td>
 </tr>
 <tr>
