@@ -10,6 +10,7 @@
 <a href="https://github.com/ElChefZ/security-gatekeeper"><img src="https://img.shields.io/badge/-security--gatekeeper-111?style=flat-square&logo=claude&logoColor=22E6A8" alt="security-gatekeeper"></a>
 <a href="https://github.com/ElChefZ/design-director"><img src="https://img.shields.io/badge/-design--director-111?style=flat-square&logo=claude&logoColor=FF7A59" alt="design-director"></a>
 <a href="https://github.com/ElChefZ/favowrite"><img src="https://img.shields.io/badge/-favowrite-111?style=flat-square&logo=claude&logoColor=8FD0FF" alt="favowrite"></a>
+<a href="https://github.com/ElChefZ/home-network-security-check"><img src="https://img.shields.io/badge/-network--check-111?style=flat-square&logo=claude&logoColor=4DA3FF" alt="home-network-security-check"></a>
 <a href="https://github.com/ElChefZ/MiniWin"><img src="https://img.shields.io/badge/-MiniWin-111?style=flat-square&logo=github&logoColor=5EEAD4" alt="MiniWin"></a>
 <a href="https://github.com/ElChefZ/PassSecure"><img src="https://img.shields.io/badge/-PassSecure-111?style=flat-square&logo=github&logoColor=A78BFA" alt="PassSecure"></a>
 <img src="https://komarev.com/ghpvc/?username=ElChefZ&style=flat-square&color=8AA4FF&label=visitors" alt="visitors">
@@ -72,25 +73,34 @@ const elchef = {
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://github.com/ElChefZ/favowrite"><img src="https://raw.githubusercontent.com/ElChefZ/favowrite/main/assets/banner.png" alt="Favowrite"></a><br>
 <b><a href="https://github.com/ElChefZ/favowrite">Favowrite</a></b> · 9,353 SVG icons with 19 ready-made animations · <a href="https://elchefz.github.io/favowrite/">live demo</a><br>
 <img src="https://img.shields.io/badge/-NEW-FFB84D?style=flat-square">
 <img src="https://img.shields.io/badge/-0%20dependencies-111?style=flat-square">
 <img src="https://img.shields.io/badge/-Apache--2.0-111?style=flat-square">
 </td>
-<td align="center" width="33%">
+<td align="center" width="50%">
 <a href="https://github.com/ElChefZ/design-director"><img src="https://raw.githubusercontent.com/ElChefZ/design-director/main/assets/banner.png" alt="Design Director"></a><br>
 <b><a href="https://github.com/ElChefZ/design-director">Design Director</a></b> · turns Claude into a full design studio: UI/UX, design systems, visual QA<br>
 <img src="https://img.shields.io/badge/-NEW-FF7A59?style=flat-square">
 <img src="https://img.shields.io/badge/-WCAG%202.2%20AA-111?style=flat-square">
 <img src="https://img.shields.io/badge/-Apache--2.0-111?style=flat-square">
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" width="50%">
 <a href="https://github.com/ElChefZ/security-gatekeeper"><img src="https://raw.githubusercontent.com/ElChefZ/security-gatekeeper/main/assets/banner.png" alt="Security Gatekeeper"></a><br>
 <b><a href="https://github.com/ElChefZ/security-gatekeeper">Security Gatekeeper</a></b> · pre-release security audit with a GO / NO-GO verdict<br>
 <img src="https://img.shields.io/badge/-GO%20%2F%20NO--GO-22E6A8?style=flat-square">
 <img src="https://img.shields.io/badge/-EN%20·%20PT--BR%20·%20ES-111?style=flat-square">
+<img src="https://img.shields.io/badge/-Apache--2.0-111?style=flat-square">
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/ElChefZ/home-network-security-check"><img src="https://raw.githubusercontent.com/ElChefZ/home-network-security-check/main/assets/banner.png" alt="Home Network Security Check"></a><br>
+<b><a href="https://github.com/ElChefZ/home-network-security-check">Home Network Security Check</a></b> · audit-first check of your Windows PC and home network, with a printable roadmap<br>
+<img src="https://img.shields.io/badge/-NEW-4DA3FF?style=flat-square">
+<img src="https://img.shields.io/badge/-works%20with%20any%20AI-111?style=flat-square">
 <img src="https://img.shields.io/badge/-Apache--2.0-111?style=flat-square">
 </td>
 </tr>
