@@ -13,6 +13,8 @@
 <a href="https://github.com/ElChefZ/home-network-security-check"><img src="https://img.shields.io/badge/-network--check-111?style=flat-square&logo=claude&logoColor=4DA3FF" alt="home-network-security-check"></a>
 <a href="https://github.com/ElChefZ/MiniWin"><img src="https://img.shields.io/badge/-MiniWin-111?style=flat-square&logo=github&logoColor=5EEAD4" alt="MiniWin"></a>
 <a href="https://github.com/ElChefZ/PassSecure"><img src="https://img.shields.io/badge/-PassSecure-111?style=flat-square&logo=github&logoColor=A78BFA" alt="PassSecure"></a>
+<a href="https://github.com/ElChefZ/PrunkiE"><img src="https://img.shields.io/badge/-PrunkiE-111?style=flat-square&logo=github&logoColor=F5A524" alt="PrunkiE"></a>
+<a href="https://github.com/ElChefZ/quantum-resistant-bitcoin"><img src="https://img.shields.io/badge/-quantum--resistant--bitcoin-111?style=flat-square&logo=bitcoin&logoColor=F7931A" alt="quantum-resistant-bitcoin"></a>
 <img src="https://komarev.com/ghpvc/?username=ElChefZ&style=flat-square&color=8AA4FF&label=visitors" alt="visitors">
 
 </div>
@@ -20,11 +22,11 @@
 ```ts
 const elchef = {
   role:        "indie dev · tool builder",
-  builds:      ["Windows apps", "web tools", "Claude skills", "tiny utilities that save time"],
-  stack:       ["C#", ".NET", "PowerShell", "JavaScript"],
+  builds:      ["Windows apps", "AI tools", "Claude skills", "research", "tiny utilities that save time"],
+  stack:       ["C#", ".NET", "Rust", "Tauri", "TypeScript", "PowerShell"],
   rules:       ["free", "private", "no bloat", "looks good"],
   pairs_with:  "Claude 🤖",
-  currently:   "open-sourcing my Claude skills 🧩 (PRs welcome!)",
+  currently:   "shipping PrunkiE 🧠 · post-quantum Bitcoin research ₿ · PRs to open source",
   fun_fact:    "every tool starts as a problem that annoyed me",
 };
 ```
@@ -65,6 +67,24 @@ const elchef = {
 <img src="https://img.shields.io/badge/-WPF-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
 <img src="https://img.shields.io/badge/-Avalonia-111?style=flat-square&logo=linux&logoColor=FCC624">
 <img src="https://img.shields.io/badge/-AES--256%20·%20ML--KEM-111?style=flat-square">
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/ElChefZ/PrunkiE"><img src="./assets/thumbs/prunkie.png" alt="PrunkiE"></a><br>
+<b><a href="https://github.com/ElChefZ/PrunkiE">PrunkiE</a></b> · Claude, OpenAI, Gemini &amp; local models in one chat, switch mid-conversation<br>
+<img src="https://img.shields.io/badge/-NEW%20·%20v1.13.4-F5A524?style=flat-square">
+<img src="https://img.shields.io/badge/-Rust-111?style=flat-square&logo=rust&logoColor=white">
+<img src="https://img.shields.io/badge/-Tauri%202-111?style=flat-square&logo=tauri&logoColor=FFC131">
+<img src="https://img.shields.io/badge/-TypeScript-111?style=flat-square&logo=typescript&logoColor=3178C6">
+<img src="https://img.shields.io/badge/-llama.cpp%20·%20Ollama-111?style=flat-square&logo=ollama&logoColor=white">
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/ElChefZ/quantum-resistant-bitcoin"><img src="./assets/thumbs/quantum-bitcoin.png" alt="Toward a Quantum-Resistant Bitcoin Architecture"></a><br>
+<b><a href="https://github.com/ElChefZ/quantum-resistant-bitcoin">Quantum-Resistant Bitcoin</a></b> · research on post-quantum signatures &amp; migration paths for Bitcoin<br>
+<img src="https://img.shields.io/badge/-v2.5-F7931A?style=flat-square">
+<img src="https://img.shields.io/badge/-paper%20+%20guide%20in%208%20languages-111?style=flat-square">
+<img src="https://img.shields.io/badge/-BIP--360%20·%20P2MR-111?style=flat-square&logo=bitcoin&logoColor=F7931A">
 </td>
 </tr>
 </table>
@@ -108,6 +128,16 @@ const elchef = {
 
 <div align="center"><sub>Drop the folder into Claude and go. Ideas, issues and PRs are very welcome 🤝</sub></div>
 
+### 🤝 Open-source contributions
+
+Small, focused fixes and docs PRs to projects I use:
+
+<a href="https://github.com/bitcoin/bips/pulls?q=is%3Apr+author%3AElChefZ"><img src="https://img.shields.io/badge/-bitcoin%2Fbips-111?style=flat-square&logo=bitcoin&logoColor=F7931A" alt="bitcoin/bips"></a>
+<a href="https://github.com/callebtc/secp384k1/pulls?q=is%3Apr+author%3AElChefZ"><img src="https://img.shields.io/badge/-secp384k1-111?style=flat-square&logo=bitcoin&logoColor=F7931A" alt="secp384k1"></a>
+<a href="https://github.com/armory3d/armorpaint/pulls?q=is%3Apr+author%3AElChefZ"><img src="https://img.shields.io/badge/-ArmorPaint-111?style=flat-square&logo=github&logoColor=white" alt="ArmorPaint"></a>
+<a href="https://github.com/JannisX11/blockbench/pulls?q=is%3Apr+author%3AElChefZ"><img src="https://img.shields.io/badge/-Blockbench-111?style=flat-square&logo=github&logoColor=1E93D9" alt="Blockbench"></a>
+<a href="https://github.com/obra/superpowers/pulls?q=is%3Apr+author%3AElChefZ"><img src="https://img.shields.io/badge/-superpowers-111?style=flat-square&logo=claude&logoColor=D97757" alt="obra/superpowers"></a>
+
 ### ⚡ Toolbox
 
 <img align="right" src="./elchefz-card.svg" width="300" alt="ElChefZ — builds tools it wishes existed and gives them away">
@@ -117,6 +147,8 @@ const elchef = {
 <td><b>languages</b></td>
 <td>
 <img src="https://img.shields.io/badge/-C%23-111?style=flat-square&logo=dotnet&logoColor=9B4F96">
+<img src="https://img.shields.io/badge/-Rust-111?style=flat-square&logo=rust&logoColor=white">
+<img src="https://img.shields.io/badge/-TypeScript-111?style=flat-square&logo=typescript&logoColor=3178C6">
 <img src="https://img.shields.io/badge/-JavaScript-111?style=flat-square&logo=javascript&logoColor=F7DF1E">
 <img src="https://img.shields.io/badge/-PowerShell-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzUzOTFGRSIgZD0iTTMgNGw5IDgtOSA4VjE2bDUtNC01LTR6TTEyIDE4aDl2MmgtOXoiLz48L3N2Zz4=">
 <img src="https://img.shields.io/badge/-HTML5-111?style=flat-square&logo=html5&logoColor=E34F26">
@@ -127,6 +159,7 @@ const elchef = {
 <td><b>desktop</b></td>
 <td>
 <img src="https://img.shields.io/badge/-.NET-111?style=flat-square&logo=dotnet&logoColor=512BD4">
+<img src="https://img.shields.io/badge/-Tauri%202-111?style=flat-square&logo=tauri&logoColor=FFC131">
 <img src="https://img.shields.io/badge/-WinUI%203-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
 <img src="https://img.shields.io/badge/-WebView2-111?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwNzhENCIgZD0iTTEgMWgxMC41djEwLjVIMXpNMTIuNSAxSDIzdjEwLjVIMTIuNXpNMSAxMi41aDEwLjVWMjNIMXpNMTIuNSAxMi41SDIzVjIzSDEyLjV6Ii8+PC9zdmc+">
 <img src="https://img.shields.io/badge/-Avalonia-111?style=flat-square&logo=linux&logoColor=FCC624">
@@ -138,6 +171,7 @@ const elchef = {
 <img src="https://img.shields.io/badge/-Claude-111?style=flat-square&logo=claude&logoColor=D97757">
 <img src="https://img.shields.io/badge/-Claude%20Code-111?style=flat-square&logo=anthropic&logoColor=white">
 <img src="https://img.shields.io/badge/-Ollama-111?style=flat-square&logo=ollama&logoColor=white">
+<img src="https://img.shields.io/badge/-llama.cpp-111?style=flat-square">
 <img src="https://img.shields.io/badge/-Git-111?style=flat-square&logo=git&logoColor=F05032">
 <img src="https://img.shields.io/badge/-GitHub-111?style=flat-square&logo=github&logoColor=white">
 </td>
