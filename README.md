@@ -12,6 +12,7 @@
 <a href="https://github.com/ElChefZ/favowrite"><img src="https://img.shields.io/badge/-favowrite-111?style=flat-square&logo=claude&logoColor=8FD0FF" alt="favowrite"></a>
 <a href="https://github.com/ElChefZ/home-network-security-check"><img src="https://img.shields.io/badge/-network--check-111?style=flat-square&logo=claude&logoColor=4DA3FF" alt="home-network-security-check"></a>
 <a href="https://github.com/ElChefZ/MiniWin"><img src="https://img.shields.io/badge/-MiniWin-111?style=flat-square&logo=github&logoColor=5EEAD4" alt="MiniWin"></a>
+<a href="https://github.com/ElChefZ/MortalBow"><img src="https://img.shields.io/badge/-MortalBow-111?style=flat-square&logo=rust&logoColor=36D9C6" alt="MortalBow"></a>
 <a href="https://github.com/ElChefZ/PassSecure"><img src="https://img.shields.io/badge/-PassSecure-111?style=flat-square&logo=github&logoColor=A78BFA" alt="PassSecure"></a>
 <a href="https://github.com/ElChefZ/PrunkiE"><img src="https://img.shields.io/badge/-PrunkiE-111?style=flat-square&logo=github&logoColor=F5A524" alt="PrunkiE"></a>
 <a href="https://github.com/ElChefZ/quantum-resistant-bitcoin"><img src="https://img.shields.io/badge/-quantum--resistant--bitcoin-111?style=flat-square&logo=bitcoin&logoColor=F7931A" alt="quantum-resistant-bitcoin"></a>
@@ -26,7 +27,7 @@ const elchef = {
   stack:       ["C#", ".NET", "Rust", "Tauri", "TypeScript", "PowerShell"],
   rules:       ["free", "private", "no bloat", "looks good"],
   pairs_with:  "Claude 🤖",
-  currently:   "shipping PrunkiE 🧠 · post-quantum Bitcoin research ₿ · PRs to open source",
+  currently:   "shipping MortalBow 🏹 · post-quantum Bitcoin research ₿ · PRs to open source",
   fun_fact:    "every tool starts as a problem that annoyed me",
 };
 ```
@@ -86,6 +87,17 @@ const elchef = {
 <img src="https://img.shields.io/badge/-paper%20+%20guide%20in%208%20languages-111?style=flat-square">
 <img src="https://img.shields.io/badge/-BIP--360%20·%20P2MR-111?style=flat-square&logo=bitcoin&logoColor=F7931A">
 </td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/ElChefZ/MortalBow"><img src="./assets/thumbs/mortalbow.png" alt="MortalBow"></a><br>
+<b><a href="https://github.com/ElChefZ/MortalBow">MortalBow</a></b> · catches the trick hackers use to turn your antivirus off: malware protection for Windows<br>
+<img src="https://img.shields.io/badge/-NEW%20·%20v0.1.0-36D9C6?style=flat-square">
+<img src="https://img.shields.io/badge/-Rust-111?style=flat-square&logo=rust&logoColor=white">
+<img src="https://img.shields.io/badge/-egui-111?style=flat-square">
+<img src="https://img.shields.io/badge/-BYOVD%20·%20firewall%20·%20YARA-111?style=flat-square">
+</td>
+<td align="center" width="50%"></td>
 </tr>
 </table>
 
